@@ -139,11 +139,11 @@ function enviar() {
     var nao = pessoas.filter(function(p){return p.pres==='nao';}).map(function(p){return p.nome;});
     var msg = '';
     if (vao.length) {
-      msg += '🎉 Que alegria! Ficamos muito felizes em saber que <strong>' + vao.join(', ') + '</strong> estarão presentes para celebrar esse momento especial com a Myrella!';
+      msg += '🎉 Que alegria! Ficamos muito felizes em saber que <strong>' + vao.join(', ') + '</strong> estará presentes para celebrar esse momento especial com a Myrella!';
       if (!nao.length) msg += '<br><br>Nos vemos em 21 de agosto! 🦋';
     }
     if (nao.length) {
-      msg += '<br><br>💜 É uma pena que <strong>' + nao.join(', ') + '</strong> não poderão estar presentes. Agradecemos imensamente por responder e por fazer parte dessa história!';
+      msg += '<br><br>💜 É uma pena que <strong>' + nao.join(', ') + '</strong> não poderá estar presentes. Agradecemos imensamente por responder e por fazer parte dessa história!';
     }
     document.getElementById('msg-ok').innerHTML = msg;
     mostrar('page-success');
